@@ -26,6 +26,12 @@ To write a Python program that demonstrates **operator overloading** by overload
 
 ## 💻 Program
 
+<img width="619" height="392" alt="image" src="https://github.com/user-attachments/assets/c73e8ee6-8e72-400a-a3e7-1fe60954cf90" />
+
 ## Output
 
+<img width="319" height="58" alt="image" src="https://github.com/user-attachments/assets/c273d730-3c54-4284-b85e-5bec8632a283" />
+
 ## Result
+
+Thus, the Python program to demonstrate operator overloading of the less than (<) operator was written and executed successfully, and the output was verified.
