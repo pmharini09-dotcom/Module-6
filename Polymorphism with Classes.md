@@ -27,6 +27,12 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 
 ## 💻 Program
 
+<img width="569" height="598" alt="image" src="https://github.com/user-attachments/assets/f6201bc8-4ced-4476-b672-83efb55b16c6" />
+
 ## Output
 
+<img width="273" height="147" alt="image" src="https://github.com/user-attachments/assets/0cbd5dc1-d2a3-442d-b294-b7cfe8eae47e" />
+
 ## Result
+
+Thus, the Python program to demonstrate polymorphism using the Beans and Mango classes and a generic function was written and executed successfully, and the output was verified.
